@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\VisionSharp.Core\VisionSharp.Core.csproj" />
+    <ProjectReference Include="..\VisionSharp.Operators\VisionSharp.Operators.csproj" />
+    <ProjectReference Include="..\VisionSharp.Calibration\VisionSharp.Calibration.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+</Project>

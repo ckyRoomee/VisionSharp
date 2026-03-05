@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\VisionSharp.Core\VisionSharp.Core.csproj" />
+    <ProjectReference Include="..\..\src\VisionSharp.Operators\VisionSharp.Operators.csproj" />
+    <ProjectReference Include="..\..\src\VisionSharp.Inference\VisionSharp.Inference.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+</Project>

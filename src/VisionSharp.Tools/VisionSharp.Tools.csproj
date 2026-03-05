@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\VisionSharp.Core\VisionSharp.Core.csproj" />
+    <ProjectReference Include="..\VisionSharp.Geometry\VisionSharp.Geometry.csproj" />
+    <ProjectReference Include="..\VisionSharp.Filters\VisionSharp.Filters.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Description>Vision measurement tools: caliper, line find, circle find</Description>
+  </PropertyGroup>
+
+</Project>

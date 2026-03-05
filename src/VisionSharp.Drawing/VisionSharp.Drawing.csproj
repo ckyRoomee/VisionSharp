@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\VisionSharp.Core\VisionSharp.Core.csproj" />
+    <ProjectReference Include="..\VisionSharp.Geometry\VisionSharp.Geometry.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Description>Image graphics rendering for visualization and annotation</Description>
+  </PropertyGroup>
+
+</Project>

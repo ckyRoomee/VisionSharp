@@ -1,0 +1,32 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.vs/
+.vscode/
+.idea/
+
+## NuGet
+*.nupkg
+**/packages/
+project.lock.json
+*.nuget.props
+*.nuget.targets
+
+## Build
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+publish/
+
+## OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+## Test results
+TestResults/
+coverage/
